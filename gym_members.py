@@ -18,3 +18,4 @@ X = members.drop("renewed", axis=1)
 y = members["renewed"]
 print("X:", X.to_numpy().shape, "y:", y.to_numpy().shape)
 print(X.to_numpy()[:2])
+print(members["renewed"].value_counts())
